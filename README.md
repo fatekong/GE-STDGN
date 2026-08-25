@@ -1,3 +1,5 @@
+
+
 # GE-STDGN
  Spatio-temporal weather prediction model based on graph evolution
 ## Requirement
@@ -24,7 +26,7 @@
     │   ├── population.py           // define about population
     │   ├── utils.py                // define about genetic operations
     │   ├── individual.py           // define about individuals
-    ├── baseline.py                 // baselines based on traditional machine learning methods
+    ├── baselines.py                // baselines based on traditional machine learning methods
     ├── feature_selection.py        // feature selection
     ├── graph_evolution.py          // setup of graph evolution
     ├── main.py
